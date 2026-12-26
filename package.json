@@ -36,5 +36,9 @@
   },
   "engines": {
     "node": ">=22"
+  },
+  "overrides": {
+    "cross-spawn": "7.1.1",
+    "vite": "8.2.6"
   }
 }
